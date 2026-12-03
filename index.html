@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5125a8">
+  <meta name="description" content="AFriDesk, votre bureau numérique pour accéder à des services professionnels en Afrique.">
+  <title>AFriDesk — Le bureau numérique</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="AFriDesk accueil"><img src="assets/logo.svg" alt=""><span>AFriDesk</span></a>
+    <div class="top-actions">
+      <button class="icon-btn" id="installBtn" hidden>Installer</button>
+      <button class="avatar" id="profileBtn" title="Mon profil">AD</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">VOTRE BUREAU NUMÉRIQUE</span>
+        <h1>Vos projets avancent.<br><em>On s'occupe du reste.</em></h1>
+        <p>Des services numériques utiles, des professionnels à votre écoute et un suivi clair de chaque demande.</p>
+        <button class="primary" id="exploreBtn">Découvrir les services <span>→</span></button>
+      </div>
+      <div class="hero-art">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="hero-card"><div class="hero-card-icon">✦</div><b>Un seul espace.</b><br><span>Vos services, vos demandes, votre suivi.</span><div class="hero-stat"><strong>24/7</strong><small>Votre espace accessible</small></div></div>
+      </div>
+    </section>
+
+    <section class="trust-row">
+      <div><b>01</b><span>Choisissez un service</span></div><div><b>02</b><span>Décrivez votre besoin</span></div><div><b>03</b><span>Suivez votre demande</span></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-head"><div><span class="eyebrow">LE CATALOGUE</span><h2>Que pouvons-nous faire pour vous ?</h2></div><span class="muted" id="serviceCount">6 services</span></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="Tous">Tous</button><button class="filter" data-filter="Documents">Documents</button><button class="filter" data-filter="Design">Design</button><button class="filter" data-filter="Numérique">Numérique</button><button class="filter" data-filter="Entreprise">Entreprise</button>
+      </div>
+      <div class="service-grid" id="serviceGrid"></div>
+    </section>
+
+    <section class="split-panel">
+      <div><span class="eyebrow light">AFRIDESK POUR LES PROS</span><h2>Moins de désordre.<br>Plus de clients satisfaits.</h2><p>Centralisez les demandes, organisez les commandes et gardez une vue claire sur votre activité.</p></div>
+      <div class="panel-points"><div>✓ Gestion des demandes</div><div>✓ Suivi des statuts</div><div>✓ Historique des échanges</div><div>✓ Tableau de bord d'activité</div></div>
+    </section>
+
+    <section class="section how">
+      <span class="eyebrow">SIMPLE ET TRANSPARENT</span><h2>Un accompagnement à chaque étape.</h2>
+      <div class="steps"><article><span>01</span><h3>Vous expliquez</h3><p>Décrivez votre besoin et ajoutez les détails utiles.</p></article><article><span>02</span><h3>Nous confirmons</h3><p>Un gestionnaire vérifie la demande et précise le prix et le délai.</p></article><article><span>03</span><h3>Vous recevez</h3><p>Suivez l'avancement et retrouvez vos échanges dans votre espace.</p></article></div>
+    </section>
+
+    <footer><a class="brand footer-brand" href="#"><img src="assets/logo.svg" alt=""><span>AFriDesk</span></a><span>Le numérique au service de vos projets.</span><span>© <span id="year"></span> AFriDesk</span></footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navigation principale">
+    <button class="nav-item selected" data-view="home"><span>⌂</span>Accueil</button>
+    <button class="nav-item" data-view="orders"><span>▤</span>Demandes</button>
+    <button class="nav-item" data-view="messages"><span>✉</span>Messages</button>
+    <button class="nav-item" data-view="account"><span>◉</span>Compte</button>
+  </nav>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" id="closeModal" aria-label="Fermer">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
